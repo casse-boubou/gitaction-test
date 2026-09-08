@@ -10,7 +10,7 @@ def extract_pinned_packages(instruction_text):
     # Extract apk add packages
     pinned_versions = {}
     install_match = re.findall(
-        r"apk\s+(?:--[a-zA-Z-_.]+\s+)*add\s+(?:(?:--)[a-zA-Z-_.\s]+)*\s(?P<packages>[a-zA-Z0-9][a-zA-Z0-9+_.-]*=[a-zA-Z0-9.-]+(?:\s+[a-zA-Z0-9][a-zA-Z0-9+_.-]*=[a-zA-Z0-9.-]+)*)\s*(?:&&|;|$)",
+        r"apk\s+(?:--[a-zA-Z-_.]+\s+)*add\s+(?:(?:--)[a-zA-Z-_.\s]+)*\s(?P<packages>[a-zA-Z0-9][a-zA-Z0-9-_.]*=[a-zA-Z0-9-_.]+(?:\s+[a-zA-Z0-9][a-zA-Z0-9-_.]*=[a-zA-Z0-9-_.]+)*)\s*(?:&&|;|$)",
         instruction_text)
     if install_match:
         for pkg_token_group in install_match:
