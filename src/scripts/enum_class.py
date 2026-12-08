@@ -44,7 +44,7 @@ class LookupEnum(Enum):
 
 class LatestDistribVersion(LookupEnum):
     """Version to use for each distribution when the Dockerfile requests the 'latest' tag."""
-    ALPINE = 3.24
+    ALPINE = 3.25
     UBUNTU = 26.04
     DEBIAN = 13
 

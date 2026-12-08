@@ -48,7 +48,7 @@ allow_outdated_for: "{'debian': ['12'], 'alpine': ['3.20', '3.22']}"
 
 - The repository must be checked out **before** this action (via [`actions/checkout`](https://github.com/actions/checkout)), because the action reads the `Dockerfile` from `$GITHUB_WORKSPACE`.
 - A Linux runner with `bash` and `sudo` available (e.g., `ubuntu-latest`), as the action installs `syft` via a shell script.
-- Outbound network access to: `pypi.org` (Python dependencies), `get.anchore.io` (installation of `syft`), as well as `deb.debian.org`, `security.debian.org`, `archive.ubuntu.com`, and `dl-cdn.alpinelinux.org` (downloading package indexes).
+- Outbound network access to: `pypi.org` (Python dependencies), `get.anchore.io` (installation of `syft`), as well as `deb.debian.org`, `security.debian.org`, `archive.ubuntu.com`, `dl-cdn.alpinelinux.org` and `cdn.alpinelinux.org` (downloading package indexes).
 
 ## Inputs
 

@@ -48,7 +48,7 @@ allow_outdated_for: "{'debian': ['12'], 'alpine': ['3.20', '3.22']}"
 
 - Le dépôt doit être checkout **avant** cette action (via [`actions/checkout`](https://github.com/actions/checkout)), car l'action lit le `Dockerfile` depuis `$GITHUB_WORKSPACE`.
 - Un runner Linux avec `bash` et `sudo` disponibles (ex. `ubuntu-latest`), car l'action installe `syft` via un script shell.
-- Un accès réseau sortant vers : `pypi.org` (dépendances Python), `get.anchore.io` (installation de `syft`), ainsi que `deb.debian.org`, `security.debian.org`, `archive.ubuntu.com` et `dl-cdn.alpinelinux.org` (téléchargement des index de paquets).
+- Un accès réseau sortant vers : `pypi.org` (dépendances Python), `get.anchore.io` (installation de `syft`), ainsi que `deb.debian.org`, `security.debian.org`, `archive.ubuntu.com`, `dl-cdn.alpinelinux.org` et `cdn.alpinelinux.org` (téléchargement des index de paquets).
 
 ## Entrées
 

@@ -111,8 +111,12 @@ def download_package_index(distribution, version):
     # Create list of URL where download archives
     download_urls = {}
     for repo in repo_names:
-        url = f"https://dl-cdn.alpinelinux.org/alpine/v{resolved_version}/{repo}/x86_64/APKINDEX.tar.gz"
-        download_urls[repo] = url
+        if float(resolved_version) >= 3.25 :
+            url = f"https://cdn.alpinelinux.org/v{resolved_version}/{repo}/x86_64/APKINDEX.tar.gz"
+            download_urls[repo] = url
+        else:
+            url = f"https://dl-cdn.alpinelinux.org/alpine/v{resolved_version}/{repo}/x86_64/APKINDEX.tar.gz"
+            download_urls[repo] = url
 
     # Download and extract archive if not exist
     for repo, url in download_urls.items():
